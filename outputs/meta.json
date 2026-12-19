@@ -1,0 +1,106 @@
+{
+  "target": "PAYC",
+  "peers": [
+    "PCTY",
+    "ADP",
+    "PAYX",
+    "WDAY"
+  ],
+  "acquirer": "ADP",
+  "price": {
+    "price": 243.0,
+    "as_of": "2026-12-14",
+    "low_52w": 112.91992950439452,
+    "high_52w": 274.16387939453125
+  },
+  "beta": {
+    "raw_beta": 0.855964652013386,
+    "adjusted_beta": 0.9034963168489687,
+    "observations": 104
+  },
+  "wacc": {
+    "cost_of_equity": 0.09219229742669328,
+    "after_tax_cost_of_debt": 0.041800000000000004,
+    "weight_equity": 1.0,
+    "weight_debt": 0.0,
+    "wacc": 0.09219229742669328
+  },
+  "dcf_gordon": {
+    "wacc": 0.09219229742669328,
+    "terminal_growth": 0.03,
+    "pv_fcf": 1869203430.89894,
+    "terminal_value": 9111434737.681469,
+    "pv_terminal": 5862612934.491534,
+    "enterprise_value": 7731816365.390474,
+    "equity_value": 8101816365.390474,
+    "per_share": 179.90128399159312,
+    "tv_share_of_ev": 0.7582452372684434,
+    "implied_perpetual_growth": 0.030000000000000006,
+    "implied_exit_multiple": 8.170004454908778
+  },
+  "dcf_exit": {
+    "wacc": 0.09219229742669328,
+    "terminal_growth": 0.03,
+    "pv_fcf": 1869203430.89894,
+    "terminal_value": 20147158480.028797,
+    "pv_terminal": 12963380115.075445,
+    "enterprise_value": 14832583545.974384,
+    "equity_value": 15202583545.974384,
+    "per_share": 337.5742150357224,
+    "tv_share_of_ev": 0.873979915561895,
+    "implied_perpetual_growth": 0.0631606789739409,
+    "implied_exit_multiple": 18.065472592900754
+  },
+  "deal": {
+    "offer_price": 315.90000000000003,
+    "purchase_equity": 17727044400.000004,
+    "cash_paid": 8863522200.000002,
+    "stock_paid": 8863522200.000002,
+    "new_shares": 28498239.705134764,
+    "standalone_eps": 10.943466402181999,
+    "pro_forma_eps": 10.501211804699441,
+    "accretion": -0.04041266096402296,
+    "breakeven_synergies": 602538833.4065036,
+    "implied_offer_pe": 39.09802470224967,
+    "acquirer_pe": 28.420609849147812
+  },
+  "assumptions_notes": [
+    "Year-1 growth = trailing 2y revenue CAGR 10.1% (capped 15%), fading to 5%",
+    "EBIT margin starts at last FY GAAP 27.6% (+0.5%/yr, cap 38%)",
+    "SBC is treated as a real cost: GAAP EBIT is not adjusted back for stock comp"
+  ],
+  "data_notes": {
+    "PAYC": [],
+    "PCTY": [],
+    "ADP": [
+      "EBIT = pre-tax income + interest expense (no OperatingIncomeLoss tag)"
+    ],
+    "PAYX": [],
+    "WDAY": [
+      "D&A = Depreciation + OtherDepreciationAndAmortization"
+    ]
+  },
+  "inputs": {
+    "growth": [
+      0.10062325679761575,
+      0.0879674425982118,
+      0.07531162839880787,
+      0.06265581419940394,
+      0.05
+    ],
+    "ebit_margin": [
+      0.28145367256421505,
+      0.28645367256421506,
+      0.29145367256421506,
+      0.29645367256421506,
+      0.30145367256421507
+    ],
+    "da_pct": 0.0768841570592451,
+    "capex_pct": 0.11839798060997091,
+    "base_revenue": 2051700000.0,
+    "shares": 45034789.0,
+    "total_debt": 0.0,
+    "cash": 370000000.0,
+    "exit_multiple": 18.065472592900754
+  }
+}
